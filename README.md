@@ -1,3 +1,4 @@
+
 # Muhammad Hassan Tahir — Developer Portfolio
 
 A responsive React + Vite portfolio website with a dark editorial visual style and lime accent.
@@ -27,3 +28,7 @@ npm run preview
 ## Deploy
 
 You can deploy the generated `dist` folder using GitHub Pages, Vercel, or Netlify.
+=======
+# Portfolio-website
+A modern, fully responsive personal portfolio website built with React.js and Vite to showcase my professional profile, technical skills, work experience, and projects. Featuring a premium UI, interactive sections, and recruiter-focused presentation.  Developed by Muhammad Hassan Tahir | Full-Stack Developer | MERN Stack | Software Engineering
+
